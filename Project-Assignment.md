@@ -1,21 +1,23 @@
 # Info k semestrální práci
-- Semestrální práci vypracujte samostatně.
+- Semestrální práci vypracujte vždy samostatně.
 - Maximální počet bodů: 50
 
 ## Podrobný popis návrhu projektu
-- 2+ strany A4 v PDF nebo Markdown (přímo do textu Issue)
+- 2 strany návrhu v Markdown (přímo do textu Issue - naučtese psát [zde](https://www.markdowntutorial.com/))
   - stručný popis aplikace
   - popis funkcionality
+  - usecase diagram
   - wireframe jednotlivých stránek, výčet stránek
   - architektura
     - typ webového serveru
     - typ rozhraní na back-endu
-    - technologie na front-endu
-    - návrhový vzor na backendu
+    - návrhový vzor
+    - technologie nebo framework na front-endu
     - způsob komunikace mezi databází, serverem a klientem
-  - konceptuální návrh databáze - relační schéma databáze: logický + fyzický model databáze
-- pošlete do [Issues](https://github.com/nvbach91/4IZ278-2021-2022-LS/issues), název Issue `sp-xname`
-- **deadline pro zaslání návrhu je 2021-04-18**
+  - konceptuální návrh databáze - relační schéma databáze: logický + fyzický model databáze v diagramu
+  - procesní diagram, sekvenční diagram, ...
+- Založte nový Issue do [Issues](https://github.com/nvbach91/4IZ278-2021-2022-LS/issues), název Issue `sp-xname`
+- **deadline pro zaslání návrhu je konec 10. týdne výuky (neděle)**
   - deadline znamená, že pokud to nestihnete, rovnou dostanete známku nedostatečně
 
 ## Doporučená "komerčnější" témata:
@@ -53,8 +55,8 @@
 - **Annotace textu s použitím NLP + sémantických technologií**, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
 
 ## Požadavky a omezení
-- Semestrálka musí být vypracována bez jakýchkoliv funkčních šablon (např. shoptet, wix, ...).
-- PHP frameworky jako Laravel a front-endové knihovny jako Bootstrap, jQuery lze použít. 
+- Semestrálka musí být vypracována bez jakýchkoliv funkčních šablon click and play (např. shoptet, wix, shopify, ...).
+- PHP frameworky jako Laravel a front-endové knihovny jako Bootstrap, jQuery, React, ... lze použít. 
 - Veškeré funkcionality musí být naimplementovány jeho řešiteli.
 
 ## Doporučení pro samostatnou práci:
@@ -72,7 +74,7 @@
 - Frontend: HTML5, CSS3, JavaScript
 - Jazyk na backendu: PHP 7/8
 - Databáze: MySQL
-- Backend v PHP musí být napsán s OOP přístupem, kde to dává smysl
+- Backend v PHP musí být napsaný s použitím OOP přístupu, kde to dává smysl, nelze psát tzv. [špagetový kód](https://cs.wikipedia.org/wiki/%C5%A0pagetov%C3%BD_k%C3%B3d).
 - Projekt lze koncipovat jako RESTful API + samostatný AJAX frontend
 - Lze používat frameworky, nástroje a knihovny jako Laravel, Netter, CodeIgniter, Symphony, Zend, ... (např. ke tvorbě REST API, routování, ...)
 - Vhodná implementace návrhového vzoru např. MVC
@@ -88,7 +90,8 @@
 ## Termín pro odevzdání pilotní verze SP na GitHub
 - termín do konce semestru, tj. poslední výukový týden
 - pilotní verze musí mít hovotou alespoň strukturu souborů a složek a nějaký zárodek kódu, např. připojení k DB, založená schémata databáze, OOP třídy pro práci s databází, homepage, ...
-- další verze/úpravy se nahrávají přímo do stávajícího Pull Requestu
+- další verze/úpravy se nahrávají přímo do stávající vytvořená branch Pull Requestu
+- nevytvářejné nové branche na stejnou práci
 
 ## Termín pro odevzdání finální verze SP na GitHub
 - po odevzdání pilotní verze mají studenti čas k doladění projektu až do 48h před začátkem termínu obhajoby

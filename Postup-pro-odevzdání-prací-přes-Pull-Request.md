@@ -9,10 +9,11 @@
 - K tomu je potřeba odpověď do vlákna https://github.com/nvbach91/4IZ278-2021-2022-LS/issues/1
 
 ## Postup
-- Vytvořte si složku `www`, v ní složku `XNAME` a v ní složku pro tuto práci, např. `cv01`, `cv02`, `sp` a kódy zde ukládejte
-    - takže pro první cvičení budete mít např. tyto soubory: 
-        - `/www/XNAME/cv01/index.php`
-        - `/www/XNAME/cv01/css/main.css`
+- Vytvořte si složku `www`, v ní složku `XNAME` a v ní složku pro práci, kterou chcete odevzdat, např. `cv01`, `cv02`, `sp` a kódy zde ukládejte
+  - **vždy vytvářejte názvy složek a souborů malými písmeny**
+  - takže pro první cvičení budete mít např. tyto soubory: 
+    - `/www/XNAME/cv01/index.php`
+    - `/www/XNAME/cv01/css/main.css`
 
 ![image](https://user-images.githubusercontent.com/44003338/108239499-44c1c400-714a-11eb-94bd-bb43be0ddd55.png)
 

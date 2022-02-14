@@ -49,7 +49,7 @@ WHERE Email = 'nathan@drake.net';
 DELETE FROM Users WHERE Email = 'nathan@drake.net';
 ```
 
-## Bodovaná samostatná práce na cvičení
+## Bodovaná samostatná práce na cvičení (i doma)
 - Vytvořte strukturu tříd a rozhraní pro práci s databázovým souborem. Struktura bude umožňovat operace jako čtení, zápis, změna a odstranění záznamů z souborů (příště už budeme pracovat s databází).
 
 ## Postup
@@ -76,4 +76,4 @@ DELETE FROM Users WHERE Email = 'nathan@drake.net';
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv05/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
-
+- termín odevzdání do příštího čtvrtka, ale dá se to stihnout na místě, pokud budete dávat pozor

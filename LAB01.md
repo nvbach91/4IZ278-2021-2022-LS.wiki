@@ -26,7 +26,7 @@
 - KONSTANTY
 
 
-## Bodovaná samostatná práce na cvičení
+## Bodovaná samostatná práce na cvičení (i doma)
 - Vytvořte složku `cv01` a otevřete ji v IDE 
 - Zde vytvořte prázdný soubor `index.php`
 - Do souboru `index.php` vložte základní HTML5 kostru
@@ -51,3 +51,4 @@
   - https://eso.vse.cz/~nguv03/cv01/
   - https://github.com/nvbach91/4IZ278-2021-2022-LS/tree/master/www/nguv03/cv01
 - 1 bod dostanete až po nahrání programu na GitHub přes PullRequest a jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
+- termín odevzdání do příštího čtvrtka, ale dá se to stihnout na místě, pokud budete dávat pozor

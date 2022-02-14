@@ -82,7 +82,7 @@
 - Přepoužitelnost
 - Snadné zacházení s chybami
 
-## Bodovaná samostatná práce na cvičení
+## Bodovaná samostatná práce na cvičení (i doma)
 - Vytvořte domovskou stránku pro e-shop, kde budou zobrazeny seznam kategorií, produkty a slider pro akční produkty podle dat v databázi.
 
 ## Návod
@@ -168,4 +168,4 @@ SELECT * FROM products;
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv06/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
-
+- termín odevzdání do příštího čtvrtka, ale dá se to stihnout na místě, pokud budete dávat pozor

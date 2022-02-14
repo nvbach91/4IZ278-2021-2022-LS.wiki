@@ -24,7 +24,7 @@
 - asociativní pole (ekvivalent JavaScript object)
 - datum v PHP
 
-## Bodovaná samostatná práce na cvičení
+## Bodovaná samostatná práce na cvičení (i doma)
 - vytvořte složku `/www/XNAME/cv02`
 - připravte si tam výstup z prvního cvičení (vizitka). Pokud se vám nelibí to, co jste naprogramovali, nebo jste chyběli na prvním cvičení, můžete vycházet z https://github.com/nvbach91/4IZ278-2021-2022-LS/tree/master/www/nguv03/cv01
 - vytvořte pomocnou funkci, která spočítá věk z datumu narození
@@ -50,3 +50,4 @@
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv02/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
+- termín odevzdání do příštího čtvrtka, ale dá se to stihnout na místě, pokud budete dávat pozor

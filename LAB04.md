@@ -25,7 +25,7 @@ Možná stihneme
 - opakování SQL
 
 
-## Bodovaná samostatná práce na cvičení
+## Bodovaná samostatná práce na cvičení (i doma)
 - Naimplementujte registraci uživatele s následujícími funkcionalitami:
   - Validace vstupů, čištění a upozorňování na chybné vstupy
   - Kontrola již existujího uživatele v souboru `users.db` podle e-mailu (nesmí být tedy stejný e-mail dvakrát)
@@ -63,7 +63,7 @@ Možná stihneme
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv04/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
-
+- termín odevzdání do příštího čtvrtka, ale dá se to stihnout na místě, pokud budete dávat pozor
 
 ## Povinný domácí úkol
-- Zkouknout tento tutoriál [SQL - Full course for beginners - https://youtu.be/HXV3zeQKqGY](https://youtu.be/HXV3zeQKqGY)
+- Připomenout si SQL a MySQL, popř. zkouknout tento tutoriál [SQL - Full course for beginners - https://youtu.be/HXV3zeQKqGY](https://youtu.be/HXV3zeQKqGY)
