@@ -10,7 +10,7 @@
 
 ## Otázky a odpovědi na GitHub Issues
 - https://github.com/nvbach91/4IZ278-2021-2022-LS/issues
-- Slouží jako FAQ s informacemi a dotazy ohledně úkolů, semestrálek, organizačních věcí předmětu, apod. kde si můžete najít odpovědi na otázky, které již byly zodpovězeny - používejte vyhledávání + Google search, případně si zakládejte nový Issue (vlákno).
+- Slouží jako Q&A s informacemi a dotazy ohledně úkolů, semestrálek, organizačních věcí předmětu, apod. kde si můžete najít odpovědi na otázky, které již byly zodpovězeny - používejte vyhledávání + Google search, případně si zakládejte nový Issue (vlákno).
 - Pravidla:
   - Jasně naformulovat otázky.
   - Snažte se otázky formulovat konkrétně s příkladem. Nedávejte tam celou semestrálku.
