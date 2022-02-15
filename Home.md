@@ -4,15 +4,12 @@
 - [Organizační věci](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Organizing-Info)
 
 ## Návody
-- [VS Code, Git, XAMPP](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/VS-Code,-Git,-XAMPP)
-<!---
-- [Hot reload](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Hot-reload)
--->
+- [Development tools](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Development-tools)
 - [eso.vse.cz](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/eso.vse.cz)
 - [Nahrávání úkolů na GitHub](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
 <!---
 - [How to Git the princess](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Git-the-princess)
-
+- [Hot reload](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Hot-reload)
 -->
 
 ## Informace k semestrální práci
