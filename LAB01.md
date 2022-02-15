@@ -5,8 +5,8 @@
 
 ## Náplň cvičení
 - rychlé opakování `HTML + CSS + JS`
-- vývojové prostředí - IDE ([VS Code](https://code.visualstudio.com/), Atom, Sublime, IntelliJ, NetBeans, ...), viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/VS-Code,-Git,-XAMPP)
-- běhové prostředí [XAMPP](https://www.apachefriends.org/index.html), viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/VS-Code,-Git,-XAMPP)
+- vývojové prostředí - IDE ([VS Code](https://code.visualstudio.com/), Atom, Sublime, IntelliJ, NetBeans, ...), viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Development-tools)
+- běhové prostředí [XAMPP](https://www.apachefriends.org/index.html), viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Development-tools)
 - rozchození serveru **`eso.vse.cz`** viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/eso.vse.cz)
 - příklad programku v PHP, `phpinfo()`,
 - nahrávání souborů na server `eso.vse.cz`,
