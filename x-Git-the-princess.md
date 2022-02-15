@@ -2,7 +2,7 @@
 Tento návod Vám pomůže s použitím Gitu během předmětu 4IZ278.
 
 ### Prerekvizita
-- Mít nainstalovaný VS Code a Git, viz [https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/VS-Code,-Git,-XAMPP](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/VS-Code,-Git,-XAMPP)
+- Mít nainstalovaný VS Code a Git, viz [https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Development-tools](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Development-tools)
 
 ### Setup
 1. Registrujte se na GitHub, pokud ještě nemáte účet -- [https://github.com/join](https://github.com/join). Zvolte si nějaké jednoduché a dobře zapamatovatelné uživatelské jméno. Toto uživatelské jméno napište do vlákna v Issues tohoto repozitáře.
