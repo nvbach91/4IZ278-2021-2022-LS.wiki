@@ -19,7 +19,7 @@
 - Vypisování,
 - Operátory - `-` `=` `+` `-` `*` `/` `%` `**` `.` `+=` `-=` `*=` `/=` `.=` `++` `--`,
 - Operátory - `!` `==` `!=` `===` `!==` `>` `<` `>=` `<=` `&&` `||`,
-- Podmínky - `if` `elseif` `else`, zkrácená podmínka,
+- Podmínky - `if` `elseif` `else`, zkrácená podmínka - ternární operátor,
 - Cykly - `while` `for` `foreach`, řídící příkazy `break`, `continue`,
 - Switch statement
 - Funkce, návratová hodnota, parametry funkce, reference,
