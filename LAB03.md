@@ -60,7 +60,7 @@
 ```
 - Nezapomeňte na **potřebné atributy** inputu jako `name`. 
 - Pro submitnutí formuláře vytvořte také tlačítko `button`.
-- Pro přehlednost **rozdělte stránku do více částí**: statické a dynamické. Horní a dolní část stránky naimportujte přes `require`.
+- Pro přehlednost **rozdělte stránku do více částí**: statické a dynamické. Horní a dolní část stránky naimportujte přes `include`, `require`.
 - Do `action` formuláře uveďte tu samou stránku. Lze použít `$_SERVER['PHP_SELF']`.
 - Do `method` uveďte `POST`.
 - V části PHP **zkontrolujte globální objekt** `$_POST` pomocí metody `empty()`.
