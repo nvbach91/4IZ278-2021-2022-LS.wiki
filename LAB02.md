@@ -39,7 +39,13 @@
 - vytvořte instance třídy `Person` pro další dvě osoby (třeba pro kamaráda, maminku, ježíška, vašeho idola, fiktivní postavy...) a uložte všechny tyto tři instance do jednoho pole
 - použijte inline `foreach` + `endforeach` pro vygenerování vizitek pro všechny vytvořené instance osob
 - =====================================================
-
+- **tuto následující část úkolu (`include` a `require`) dokončíme na dalším cvičení**
+  - dále vhodně rozdělte program na více částí, a pak použijte příkazy `include` nebo `require`, kde to dává smysl
+    - část, kde definujete třídu `Person` (Person.php)
+    - část, kde definujete pomocné funkce (utils.php)
+    - část, která slouží jako začátek HTML dokumentu, tj. od `<!DOCTYPE html>` do začátku `<body>`
+    - část, která slouží jako konec HTML dokumentu, tj. od `<script></script></body>` do konce
+    - a hlavní proměnlivá část `<main></main>`, kde instancujete osoby a vypisujete jejich informace do HTML
 - příklad řešení:
     - https://eso.vse.cz/~nguv03/cv02/
 - 1 bod dostanete až po 
