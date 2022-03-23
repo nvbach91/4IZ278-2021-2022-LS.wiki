@@ -16,7 +16,7 @@
     - způsob komunikace mezi databází, serverem a klientem
   - konceptuální návrh databáze - relační schéma databáze: logický + fyzický model databáze v diagramu
   - procesní diagram, sekvenční diagram, ...
-- Založte nový Issue do [Issues](https://github.com/nvbach91/4IZ278-2021-2022-LS/issues), název Issue `sp-xname`
+- Založte nový Issue do [Issues](https://github.com/nvbach91/4IZ278-2021-2022-LS/issues), název Issue `xname-sp`
 - **deadline pro zaslání návrhu je konec 10. týdne výuky (neděle)**
   - deadline znamená, že pokud to nestihnete, rovnou dostanete známku nedostatečně
 
