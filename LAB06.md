@@ -38,6 +38,15 @@
 | 23 | Langra |
 | 24 | Benishan |
 
+```sql
+INSERT INTO `categories` (`category_id`, `name`) VALUES
+(13, 'Laptops'),
+(14, 'Tablets'),
+(15, 'Monitors'),
+(16, 'Gaming computers'),
+(17, 'TestCategory');
+```
+
 - orders (3)
 
 | order_id | date | discount | user_id |
