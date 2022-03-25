@@ -29,6 +29,16 @@
 | 15 | Keitt | 120.00 | 23 |
 | 16 | Francine | 80.00 | 24 |
 
+```sql
+INSERT INTO `cv06_products` (`product_id`, `name`, `price`, `category_id`) VALUES
+(1,'Tommy Atkins', '49.90', 16),
+(2,'Ataulfo', '60.90', 16),
+(3,'Kent', '47.90', 13 ),
+(4,'Haden', '51.90', 14),
+(5,'Keitt', '39.90', 15),
+(6,'Francine', '59.90', 16)
+```
+
 - categories (2)
 
 | category_id | name |
