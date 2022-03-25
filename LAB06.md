@@ -39,7 +39,7 @@
 | 24 | Benishan |
 
 ```sql
-INSERT INTO `categories` (`category_id`, `name`) VALUES
+INSERT INTO `cv06_categories` (`category_id`, `name`) VALUES
 (13, 'Laptops'),
 (14, 'Tablets'),
 (15, 'Monitors'),
