@@ -1,4 +1,4 @@
-# Cvičení 09 - There is nothing more deceptive than an obvious fact.
+# Cvičení 08 - There is nothing more deceptive than an obvious fact.
 
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni/tree/master/06-databaze
@@ -32,9 +32,9 @@
 
 
 ## That's all folks
-- Ukázkové řešení: https://eso.vse.cz/~nguv03/cv09/ - nemá rozlišení oprávnění ;)
+- Ukázkové řešení: https://eso.vse.cz/~nguv03/cv08/ - nemá rozlišení oprávnění ;)
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv09/
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv08/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
 - termín odevzdání do příštího čtvrtka, ale dá se to stihnout na místě, pokud budete dávat pozor
 
