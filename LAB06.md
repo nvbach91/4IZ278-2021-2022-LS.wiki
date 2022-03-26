@@ -15,6 +15,8 @@
 ## Obrázek ze cvičení (ERD, notace Barker's)
 ![image](https://user-images.githubusercontent.com/20724910/112614229-4ce3e200-8e21-11eb-8790-126a37945887.png)
 
+## Jak nastavit itegritní omezení - reference pomocí cizího klíče
+- https://www.w3schools.com/sql/sql_foreignkey.asp
 
 ## Příklady dat
 
