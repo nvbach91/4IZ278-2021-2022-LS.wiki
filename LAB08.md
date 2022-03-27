@@ -1,9 +1,7 @@
 # Cvičení 08 - There is nothing more deceptive than an obvious fact.
 
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni/tree/master/06-databaze
-- https://github.com/4iz278/cviceni/tree/master/07-session-cookies
-- https://github.com/4iz278/cviceni/tree/master/08-uzivatele
+- https://github.com/4iz278/cviceni (06, 07, 08)
 
 ## Náplň cvičení
 - local authentication
