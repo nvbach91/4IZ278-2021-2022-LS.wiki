@@ -1,8 +1,7 @@
 # Cvičení 10 - What one man can invent, another can discover.
 
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni/tree/master/08-uzivatele
-- https://github.com/4iz278/cviceni/tree/master/09-uzivatele-db
+- https://github.com/4iz278/cviceni (08, 09)
 
 ## Náplň cvičení
 - víceuživatelský přístup k datům - kdy a jak zamykat modifikace záznamů v DB
