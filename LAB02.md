@@ -1,8 +1,6 @@
 # Cvičení 02 - Return of the Function
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni/tree/master/01-html-zaklady-php/
-- https://github.com/4iz278/cviceni/tree/master/02-retezce-soubory
-- https://github.com/4iz278/cviceni/tree/master/03-objekty
+- https://github.com/4iz278/cviceni (01, 02, 03)
 
 ## Nejčastější chyby z CV01
 - nevalidní HTML - veškeré vygenerované HTML musí být validní dle https://validator.w3.org, validátor však nezachytně úplně všechny chyby, používejte také HTML lint, napr. https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint
