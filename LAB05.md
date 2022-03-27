@@ -1,9 +1,7 @@
 # Cvičení 05 - In Code We Thrust.
 
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni/tree/master/04-objekty-II-validace
-- https://github.com/4iz278/cviceni/tree/master/05-sql
-- https://github.com/4iz278/cviceni/tree/master/06-databaze
+- https://github.com/4iz278/cviceni (04, 05, 06)
 
 ## Náplň cvičení
 - https://eso.vse.cz/~nguv03/cv05/oop/
