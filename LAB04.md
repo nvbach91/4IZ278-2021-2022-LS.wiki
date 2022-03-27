@@ -1,10 +1,7 @@
 # Cvičení 04 - File is the path to the dark site.
 
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni/tree/master/02-retezce-soubory
-- https://github.com/4iz278/cviceni/tree/master/03-objekty
-- https://github.com/4iz278/cviceni/tree/master/04-objekty-II-validace
-
+- https://github.com/4iz278/cviceni (02, 03, 04)
 
 ## Náplň cvičení
 - další postupy validace vstupů a jejich čištění i z pohledu bezpečnosti
