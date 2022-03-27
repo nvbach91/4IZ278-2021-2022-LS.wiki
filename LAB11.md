@@ -1,7 +1,7 @@
 # Cvičení 11 - Such pattern, much intel, wow!
 
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni (10)
+- https://github.com/4iz278/cviceni (12)
 
 ## Náplň cvičení
 - Model (Beginner friendly)
