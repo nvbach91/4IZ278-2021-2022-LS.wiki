@@ -1,7 +1,7 @@
 # Cvičení 11 - Such pattern, much intel, wow!
 
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni/tree/master/10-mvc
+- https://github.com/4iz278/cviceni (10)
 
 ## Náplň cvičení
 - Model (Beginner friendly)
