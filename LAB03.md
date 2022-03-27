@@ -1,9 +1,7 @@
 # Cvičení 03 - With great power comes great responsibility
 
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni/tree/master/02-retezce-soubory
-- https://github.com/4iz278/cviceni/tree/master/03-objekty
-- https://github.com/4iz278/cviceni/tree/master/04-objekty-II-validace
+- https://github.com/4iz278/cviceni (02, 03, 04)
 
 ## Náplň cvičení
 - asociativní pole (objekt)
