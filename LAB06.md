@@ -1,9 +1,7 @@
 # Cvičení 06 - To a great mind, nothing is little
 
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni/tree/master/05-sql
-- https://github.com/4iz278/cviceni/tree/master/06-databaze
-- https://github.com/4iz278/cviceni/tree/master/07-session-cookies (1-5)
+- https://github.com/4iz278/cviceni (05, 06, 07)
 
 ## Náplň cvičení
 - Připojení k databázi v PHP pomocí **`PDO`** a abstrakce OOP
