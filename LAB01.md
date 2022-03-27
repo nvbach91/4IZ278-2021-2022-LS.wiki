@@ -1,7 +1,6 @@
 # Cvičení 01 - Legacy of the Code
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni/tree/master/01-html-zaklady-php/
-- https://github.com/4iz278/cviceni/tree/master/02-retezce-soubory
+- https://github.com/4iz278/cviceni (01, 02)
 
 ## Náplň cvičení
 - rychlé opakování `HTML + CSS + JS`
