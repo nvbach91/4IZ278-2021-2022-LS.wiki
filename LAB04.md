@@ -60,7 +60,7 @@ Možná stihneme
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv04/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2021-2022-LS/wiki/Postup-pro-odevzd%C3%A1n%C3%AD-prac%C3%AD-p%C5%99es-Pull-Request)
-- termín odevzdání do příštího čtvrtka, ale dá se to stihnout na místě, pokud budete dávat pozor
+- termín odevzdání do začátku příštího cvičení, ale dá se to stihnout na místě, pokud budete dávat pozor
 
 ## Povinný domácí úkol
 - Připomenout si SQL a MySQL, popř. zkouknout tento tutoriál [SQL - Full course for beginners - https://youtu.be/HXV3zeQKqGY](https://youtu.be/HXV3zeQKqGY)
