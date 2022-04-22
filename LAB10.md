@@ -5,15 +5,19 @@
 
 ## Náplň cvičení
 - víceuživatelský přístup k datům - kdy a jak zamykat modifikace záznamů v DB
+<!---
 - composer a načtení knihoven
   - https://getcomposer.org/doc/00-intro.md#installation-windows
   - https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos
 - Facebook OAuth pomocí PHP Graph SDK
   - https://github.com/facebook/php-graph-sdk
+--->
 
 ## Bodovaná samostatná práce
 - Naimplementujte oba typy zamykání updatu produktů nebo kategorií dle popisu níže.
+<!---
 - Naimplementujte přihlášení pomocí Facebook OAuth. Po přihlášení zobrazte v rámci možností základní údaje o uživateli: jméno, email, profilový obrázek, atd.
+--->
 
 ## Víceuživatelský přístup k modifikaci dat
 V případě, že systém spravuje více adminů, je potřeba vyřešit situaci, kdy dva nebo více adminů se snaží souběžně upravovat jeden stejný záznam, aby nedošlo ke ztrátě dat / nechtěnému uložení / přepisování dat. Scenario: Admin A otevře editační stránku pro zboží s ID 99, to samé udělá Admin B. Admin A uloží modifikaci. Co se stane u Admina B? Je to problém? Jak to vyřešit?
@@ -35,6 +39,7 @@ V případě, že systém spravuje více adminů, je potřeba vyřešit situaci,
   - pokud ale ten stejný uživatel editační stránku otevře znova, tak by to mělo projít - zde kontrolujeme zda id uživatele v databázi není shodný s id aktuálního uživatele v sessionu
   - pokud editace pokračuje, při ukládání zrušíme zámek nastavením těch dvou hodnot na NULL
 
+<!---
 ## Composer tutorial
 - Instalace 
   - https://getcomposer.org/doc/00-intro.md#installation-windows
@@ -85,10 +90,14 @@ $log->warning('warning');
 - Vytvořte soubor `fb-login-callback.php`, kde budete ziskávat a ukládat vrácený `access_token` do sessionu. Poté přesměrujte uživatele na stránku profilu. Uživatel je přihlášený, je-li Facebook `access_token` uložený v sessionu.
 - Vytvořte soubor `profile.php`, kde budete pomocí uloženého `access_token` volat na Facebook Graph API a zobrazovat vrácené informace v HTML
 
+--->
+
 ## That's all folks
 - Ukázkové řešení: 
   - https://eso.vse.cz/~nguv03/cv10/
+<!---
   - https://eso.vse.cz/~nguv03/cv10/facebook/
+--->
 
 ## Domácí úkol z dnešního cvičení není
 - můžete si vypracovat úkoly které jste nestihli minule a odevzdat
